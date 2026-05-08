@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0A0F2A;
+  --orange: #FF6A00;
+  --blue: #2F6BFF;
+  --violet: #7B61FF;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: #0A0F2A;
+  color: #F5F5F5;
+  font-family: 'Neue Montreal', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0F2A;
+}
+::-webkit-scrollbar-thumb {
+  background: #2F6BFF;
+  border-radius: 3px;
+}
+
+/* Gradient text utility */
+.gradient-text {
+  background: linear-gradient(135deg, #FF6A00, #7B61FF, #2F6BFF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-orange-violet {
+  background: linear-gradient(135deg, #FF6A00, #7B61FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glass card */
+.glass-card {
+  background: rgba(47, 107, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(47, 107, 255, 0.2);
+  border-radius: 16px;
+}
+
+/* Glow border */
+.glow-border {
+  border: 1px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+}
+
+.glow-border::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, #FF6A00, #7B61FF, #2F6BFF);
+  z-index: -1;
+}
+
+/* CTA Button */
+.btn-cta {
+  background: linear-gradient(135deg, #FF6A00, #7B61FF);
+  color: #F5F5F5;
+  font-weight: 700;
+  border-radius: 12px;
+  padding: 18px 48px;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 40px rgba(255, 106, 0, 0.35);
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 60px rgba(255, 106, 0, 0.55);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #F5F5F5;
+  border: 1px solid #2F6BFF;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 14px 36px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: rgba(47, 107, 255, 0.15);
+  box-shadow: 0 0 30px rgba(47, 107, 255, 0.3);
+}
